@@ -11,6 +11,7 @@ Live: https://daniels-biosystms.github.io/website-demo/
 | Technology (the Bio-Intelligence Suite) | `technology.html` |
 | Model & global | `model.html` |
 | Sustainability | `sustainability.html` |
+| BioPulse login (a placeholder until BioPulse moves to app.danielsbiosystems.com) | `login.html` |
 
 Shared style: `css/site.css`; script (phone menu, the home page's circuit drawing, the demo form): `js/site.js`;
 pictures: `img/`.

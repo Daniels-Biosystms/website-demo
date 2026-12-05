@@ -55,6 +55,12 @@
     ro.observe(fig);
   }
 
+  // "Book a demo" picks BioPulse as the form's topic (on the home page, or arriving with ?topic=biopulse)
+  const topic = document.getElementById("f-topic");
+  const pick = (t) => { if (topic && t === "biopulse") topic.value = "Weight and health monitoring (BioPulse)"; };
+  pick(new URLSearchParams(location.search).get("topic"));
+  document.querySelectorAll("a[data-topic]").forEach((a) => a.addEventListener("click", () => pick(a.dataset.topic)));
+
   // the demo form sends nothing yet
   document.querySelectorAll("form[data-demo]").forEach((form) => {
     form.addEventListener("submit", (e) => {
